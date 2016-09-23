@@ -1,5 +1,5 @@
 ### 由来
-这个库是由来，是我在看了 Illumunate 代码后，发现其中一些方法很不错，然后把他抽了出来，并把自己在实际开发中用到的字符串，数组处理的方法加了进来，以方便实用，其中大部分方法，可以查看 laravel 框架文档，地址为：
+这个库是由来，是我在看了 Illumunate 代码后，发现其中一些方法很不错，然后把它抽了出来，并把自己在实际开发中用到的字符串，数组处理的方法加了进来，以方便使用，其中大部分方法，可以查看 laravel 框架文档，地址为：
 [http://www.golaravel.com/laravel/docs/5.0/helpers/](http://www.golaravel.com/laravel/docs/5.0/helpers/)
 
 ### 方法
