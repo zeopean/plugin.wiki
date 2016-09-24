@@ -139,17 +139,6 @@ $array = ['name' => 'Joe', 'age' => 27, 'votes' => 1];
 $array = array_only($array, ['name', 'votes']);
 ```
 
-#### array_pluck
-
-array_pluck 函数将会从数组拉出给定键值对的清单。
-```
-$array = [['name' => 'Taylor'], ['name' => 'Dayle']];
-
-$array = array_pluck($array, 'name');
-
-// ['Taylor', 'Dayle'];
-```
-
 #### array_pull
 
 array_pull 函数将会从数组返回给定的键值对，并移除它。
