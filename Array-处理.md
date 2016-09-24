@@ -18,9 +18,13 @@ $array = array_add($array, 'key', 'value');
 
 array_divide 函数返回两个数组，一个包含原本数组的键，另一个包含原本数组的值。
 ```
-$array = ['foo' => 'bar'];
+$array = [
+    'name'  => 'zeopean',
+    'age'   => 23
+];
+$array = array_divide($array);
+//array(2) { [0]=> array(2) { [0]=> string(4) "name" [1]=> string(3) "age" } [1]=> array(2) { [0]=> string(7) "zeopean" [1]=> int(23) } }
 
-list($keys, $values) = array_divide($array);
 ```
 
 #### array_dot
@@ -38,7 +42,12 @@ $array = array_dot($array);
 
 array_except 函数从数组移除给定的键值对。
 ```
-$array = array_except($array, ['keys', 'to', 'remove']);
+$array = [
+    'name'  => 'zeopean',
+    'age'   => 23
+];
+$array = array_except($array,['age']);
+//array(1) { ["name"]=> string(7) "zeopean" }
 
 ```
 
