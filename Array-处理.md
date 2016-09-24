@@ -148,29 +148,7 @@ $array = ['name' => 'Taylor', 'age' => 27];
 $name = array_pull($array, 'name');
 ```
 
-#### array_set
 
-array_set 函数将会使用「点」符号在深度嵌套数组中指定值。
-```
-$array = ['names' => ['programmer' => 'Joe']];
-
-array_set($array, 'names.editor', 'Taylor');
-```
-
-#### array_sort
-
-array_sort 函数通过给定闭包的结果来排序数组。
-```
-$array = [
-    ['name' => 'Jill'],
-    ['name' => 'Barry']
-];
-
-$array = array_values(array_sort($array, function($value)
-{
-    return $value['name'];
-}));
-```
 
 #### array_where
 
